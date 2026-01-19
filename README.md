@@ -3,8 +3,8 @@
 A comprehensive WordPress plugin for media protection and management.
 
 **Version:** 0.1.0  
-**Author:** [WP Media Guard Team](https://example.com)  
-**Plugin URI:** [https://example.com/wp-media-guard](https://example.com/wp-media-guard)  
+**Author:** [Red-User23](https://github.com/red-user23)  
+**Plugin URI:** [Useful tools](https://amateursitesporn.com/useful-tools/)  
 **License:** GPLv2 or later
 
 ## Description
@@ -68,7 +68,7 @@ WP Media Guard provides three powerful features to protect and manage your WordP
 1. Clone this repository into your WordPress plugins directory:
    ```bash
    cd wp-content/plugins
-   git clone https://github.com/yourname/wp-media-guard.git
+   git clone https://github.com/red-user23/wp-media-guard.git
    ```
 2. Activate the plugin in WordPress admin
 3. Configure settings at **Settings → WP Media Guard**
@@ -241,8 +241,7 @@ A: All functionality works without JavaScript except bulk checkbox selection.
 
 ## Support & Contributing
 
-- **Documentation:** [https://example.com/wp-media-guard](https://example.com/wp-media-guard)
-- **Author:** [https://example.com](https://example.com)
+- **Documentation:** [README.MD](https://github.com/red-user23/wp-media-guard/blob/main/README.md)
 - **Issues:** Report bugs via your repository's issue tracker
 - **Security:** See [SECURITY.md](SECURITY.md) for vulnerability reporting
 
@@ -250,7 +249,7 @@ A: All functionality works without JavaScript except bulk checkbox selection.
 
 This plugin is licensed under the GNU General Public License v2.0 or later.
 
-See [LICENSE](LICENSE) for full license text.
+See [LICENSE](LICENSE.MD) for full license text.
 
 ## Credits
 
@@ -258,5 +257,5 @@ Developed with ❤️ for the WordPress community.
 
 ---
 
-**Project Homepage:** [https://example.com/wp-media-guard](https://example.com/wp-media-guard)  
-**Author:** [https://example.com](https://example.com)
+**Project Homepage:** [GitHub red-user23](https://github.com/red-user23)  
+
