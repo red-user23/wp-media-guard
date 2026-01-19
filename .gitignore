@@ -1,48 +1,52 @@
-# Wordpress - ignore core, configuration, examples, uploads and logs.
-# https://github.com/github/gitignore/blob/main/WordPress.gitignore
-
-# Core
-#
-# Note: if you want to stage/commit WP core files
-# you can delete this whole section/until Configuration.
-/wp-admin/
-/wp-content/index.php
-/wp-content/languages
-/wp-content/plugins/index.php
-/wp-content/themes/index.php
-/wp-includes/
-/index.php
-/license.txt
-/readme.html
-/wp-*.php
-/xmlrpc.php
-
-# Configuration
+# WordPress
+.htaccess
 wp-config.php
+wp-content/uploads/
+wp-content/blogs.dir/
+wp-content/upgrade/
+wp-content/backup-db/
+wp-content/advanced-cache.php
+wp-content/wp-cache-config.php
 
-# Example themes
-/wp-content/themes/twenty*/
+# Plugin development
+vendor/
+node_modules/
+composer.lock
+package-lock.json
+yarn.lock
 
-# Example plugin
-/wp-content/plugins/hello.php
+# Build files
+/build/
+/dist/
+*.min.js
+*.min.css
 
-# Uploads
-/wp-content/uploads/
+# OS Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+._*
 
-# Log files
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# Logs
 *.log
+error_log
+debug.log
 
-# htaccess
-/.htaccess
+# Temporary files
+*.tmp
+*.bak
+*.cache
 
-# All plugins
-#
-# Note: If you wish to whitelist plugins,
-# uncomment the next line
-#/wp-content/plugins
-
-# All themes
-#
-# Note: If you wish to whitelist themes,
-# uncomment the next line
-#/wp-content/themes
+# Environment
+.env
+.env.local
+.env.*.local
